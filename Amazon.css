@@ -1,0 +1,298 @@
+*{
+    margin: 0px;
+    padding: 0px;
+  
+}
+
+/* top navbar */
+.navbar{
+    height: 55px;
+     width: 100%;
+    background-color: rgba(0, 0, 0, 0.952);
+    color: white;
+    display: flex;
+    padding: 5px;
+    align-items: center;
+   position: fixed;
+   top: 0;
+}
+div.subnavbar{
+    position: fixed;
+    top: 55px;
+}
+
+.nav__logo{
+    height: 50px;
+    width: 100px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+.hover:hover{
+    border: solid 1.5px white;
+}
+
+
+
+.logo{
+    height: 100%;
+    width: 100%;
+    background-image: url(amazon-logo-cover.png);
+    background-size: cover;
+  
+    
+}
+.location{
+    align-items: center;
+    height: 50px;
+    margin-top: 10px;
+    margin-left: 25px;
+}
+.location__font{
+    font-size: 12px;
+    margin-left: 25px;
+
+}
+.search{
+    display: flex;
+    height: 40px;
+    margin-left: 20px;
+}
+.search__select{
+    width: 50px;
+    padding: 7px;
+    background-color: rgb(225, 223, 223);
+    border-radius: 8px 0px 0px 8px;
+}
+.search__input{
+    width: 700px;
+    
+}
+.search__glass{
+    margin-left: 0px;
+    width: 50px;
+    height: 100%;
+    background-color: rgb(255, 214, 9);
+    border-radius:0px 8px 8px 0px;
+}
+.signin{
+    margin-left:30px;
+}
+.return{
+    margin-left:40px;
+}
+.cart{
+    
+    margin-left: 50px;
+    font-size: 30px;
+}
+.cart__font{
+    font-size: 20px;
+}
+
+
+
+/* sub navbar */
+.subnavbar{
+    
+    height:30px;
+  
+    background-color: #22253d;
+    color:white;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+   }
+.subnav__list{
+    display: flex;
+    
+    list-style-type: none;
+   
+}
+.subnav__item{
+    margin-left: 15px;
+}
+.sub__li{
+    margin-left: 20px;
+   padding: 8px;
+}
+.subnav__all{
+    padding: 7px;
+}
+.main{
+    height: 600px;
+    background-image: url(PC_Hero_3000x1200_Asin-toys-2x._CB547414496_.jpg);
+    background-size:cover;
+    display: flex;
+    align-items: flex-end;
+    
+}
+.box{
+    height: 300px;
+   width: 25%;
+   background-color: white;
+   margin-left: 15px;
+   margin-right: 15px;
+  
+  
+
+}
+
+
+.shop{
+    display: flex;
+   width: 100%;
+   margin-left: 10px;
+   margin-right: 10px;
+  
+  
+}
+.shop2{
+    display: flex;
+    width: 100%;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.box__image{
+    height: 240px;
+      width: 100%;
+    background-image: url(box1\ img3.jpg);
+    background-size: cover;
+}
+.box__image2{
+    height: 270px;
+    width: 100%;
+  background-image: url(box1\ img\ 1.jpg);
+  background-size: cover;
+}
+.box__image3{
+    height: 270px;
+    width: 100%;
+  background-image: url(box1\ img\ 5.webp);
+  background-size: cover;
+}
+.box__image4{
+    height: 240px;
+    width: 100%;
+  background-image: url(box1\ img6.jpg);
+  background-size: cover;
+}
+.box1__heading{
+    color: black;
+   
+}
+.underline{
+    text-decoration: none;
+}
+
+.main2{
+    margin-top: 15px;
+    width: 100%;
+    overflow: hidden;
+    background-color: gainsboro;
+}
+
+.main2__image{
+    height: 240px;
+    
+    background-image: url(box\ 2img1.jpg);
+    background-size: cover;
+
+}
+
+
+.main2__image2{
+    height: 260px;
+    
+    background-image: url(box2\ img2.jpg);
+    background-size: cover;
+
+}
+.main2__image3{
+    height: 260px;
+  
+    background-image: url(box2\ img3.jpg);
+    background-size: cover;
+
+}
+
+.main2__image4{
+    height: 260px;
+  
+    background-image: url(box2\ img4.jpg);
+    background-size: cover;
+
+}
+
+.backtotop{
+    height: 50px;
+    width: 100%;
+}
+.topbutton{
+    height: 100%;
+    width: 100%;
+    background-color: #222146f3;
+    color: white;
+    padding: 5px;
+}
+.footpanel{
+    height: 240px;
+    background-color:#22253d;
+    color: white;
+    display: flex;
+  padding-top: 40px;
+    text-align: center;
+    justify-content: center;
+justify-content: space-evenly;
+}
+
+.footpanel__list1{
+    list-style-type: none;
+}
+.footpanel__list3{
+    list-style-type: none;
+}
+.footpanel__list4{
+    list-style-type: none;
+}
+.footpanel__list2 {
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+.list__foot{text-decoration: none;
+color: white;
+}
+li{
+    margin-top: 3px;
+}
+.middle__footer{
+    height: 80px;
+    background-color:#22253d;
+    align-items: center;
+}
+.imglogo{
+    margin-left: 90vh;
+}
+.list__foot:hover{
+text-decoration: underline;
+}
+.signinlink{
+    color: white;
+    text-decoration: none;
+}
+
+@media screen and (max-width:320px){
+.search{display: none;}
+.shop{flex-direction: column;
+width: 100%;}
+.subli{margin-left: 3px;}
+.box{width:600px;}
+header{width: 50%;}
+.subnavbar{display: none;}
+.shop2{flex-direction: column;}
+
+}

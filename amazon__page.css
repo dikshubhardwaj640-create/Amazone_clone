@@ -1,0 +1,296 @@
+*{
+    margin: 0px;
+    padding: 0px;
+ 
+}
+
+/* top navbar */
+.navbar{
+    height: 55px;
+     width: 100%;
+    background-color: rgba(0, 0, 0, 0.952);
+    color: white;
+    display: flex;
+    padding: 5px;
+    align-items: center;
+    position:fixed;
+    top:0px;
+    
+}
+
+
+.nav__logo{
+    height: 50px;
+    width: 100px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+.hover:hover{
+    border: solid 1.5px white;
+}
+
+
+
+.logo{
+    height: 100%;
+    width: 100%;
+    background-image: url(amazon-logo-cover.png);
+    background-size: cover;
+  
+    
+}
+.location{
+    align-items: center;
+    height: 50px;
+    margin-top: 10px;
+    margin-left: 25px;
+}
+.location__font{
+    font-size: 12px;
+    margin-left: 25px;
+
+}
+.search{
+    display: flex;
+    height: 40px;
+    margin-left: 20px;
+}
+.search__select{
+    width: 50px;
+    padding: 7px;
+    background-color: rgb(225, 223, 223);
+    border-radius: 8px 0px 0px 8px;
+}
+.search__input{
+    width: 700px;
+    
+}
+.search__glass{
+    margin-left: 0px;
+    width: 50px;
+    height: 100%;
+    background-color: rgb(255, 214, 9);
+    border-radius:0px 8px 8px 0px;
+}
+.signin{
+    margin-left:30px;
+}
+.return{
+    margin-left:40px;
+}
+.cart{
+    
+    margin-left: 50px;
+    font-size: 30px;
+}
+.cart__font{
+    font-size: 20px;
+}
+
+
+
+/* sub navbar */
+.subnavbar{
+    
+    height:30px;
+  
+    background-color: #22253d;
+    color:white;
+    display: flex;
+    align-items: center;
+   
+    width: 100%;
+    position: fixed;
+    top:55px;
+   }
+.subnav__list{
+    display: flex;
+    
+    list-style-type: none;
+   
+}
+.subnav__item{
+    margin-left: 15px;
+}
+.sub__li{
+    margin-left: 20px;
+   padding: 8px;
+}
+.subnav__all{
+    padding: 7px;}
+
+.thirdline{
+    height: 40px;
+    width: 100%;
+    border: solid 2px rgb(168, 166, 166);
+   
+}    
+.thirdline__list{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+}
+.fourthline{
+    height: 35px;
+    width: 100%;
+    border: solid 0.5px rgb(168, 166, 166);
+}
+.fourthline__list{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    padding: 10px 10px;
+}
+.sortby{
+    border-radius: 10px;
+    padding: 0px 0px 5px ;
+    background-color: rgba(234, 229, 229, 0.968);
+}
+.main{
+    height: 85vh;
+    display: flex;
+   
+}
+.row1{
+    width: 22%;
+    float: left;
+
+}
+.row1__list{
+  padding-top: 20px;
+
+}
+.row1__listli{
+    padding: 4px;
+}
+.shopingarea{
+    height: 100vh;
+    width: 100%;
+   
+    display: flex;
+    justify-content: space-between;
+   row-gap: 10px;
+   
+  
+ 
+
+}
+.writingpart{
+    height: 20px;
+    width: 100%;
+   
+}
+
+.shopingcol1{
+    width: 17%;
+    height: 620px;
+    
+
+}
+.img1{
+    height: 300px;
+    width: 100%;
+    background-image: url(wahingmachine3.jpg);
+    background-size: cover;
+   
+}
+.img2{
+    height: 300px;
+    width: 100%;
+    background-image: url(wahingmachine3.jpg);
+    background-size: cover;
+}
+.img3{
+    height: 300px;
+    width: 100%;
+    background-image: url(washingmachine2\ -\ Copy\ \(2\).webp);
+    background-size: cover;
+}
+.data{
+    margin-top:10px;
+  
+}
+.addtocart{
+    border-radius: 10px;
+    background-color: rgb(255, 255, 0);
+    padding: 5px;
+}
+.main2{
+    height: 100vh;
+}
+.shopingarea2{display: flex;
+margin-left: 280px}
+.shopingcol2{
+margin-left: 8px;
+}
+
+
+
+
+.footpanel{
+    height: 240px;
+    background-color:#22253d;
+    color: white;
+    display: flex;
+  padding-top: 40px;
+    text-align: center;
+    justify-content: center;
+justify-content: space-evenly;
+}
+
+.footpanel__list1{
+    list-style-type: none;
+}
+.footpanel__list3{
+    list-style-type: none;
+}
+.footpanel__list4{
+    list-style-type: none;
+}
+.footpanel__list2 {
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+.list__foot{text-decoration: none;
+color: white;
+}
+li{
+    margin-top: 3px;
+}
+.middle__footer{
+    height: 80px;
+    background-color:#22253d;
+    align-items: center;
+}
+.imglogo{
+    margin-left: 90vh;
+}
+.list__foot:hover{
+text-decoration: underline;
+}
+.backtotop{
+    height: 50px;
+    width: 100%;
+}
+.topbutton{
+    height: 100%;
+    width: 100%;
+    background-color: #222146f3;
+    color: white;
+    padding: 5px;
+}
+
+@media screen and (max-width:320px){
+ .search__input{width:200px;}
+  
+  .thirdline{width: 50%;}
+  .subnavbar{display: none;}
+  .shopingarea{flex-direction: column;}
+  .shopingcol1{width: 100%;}
+  .fourthline{display: none;
+  }
+  .thirdline{display: none;}
+  .location{display: none;}
+}
